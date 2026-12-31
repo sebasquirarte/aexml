@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# aexml <a href="https://github.com/sebasquirarte/aexml"><img src="man/figures/logo.png" align="right" height="120" alt="aexml_logo" /></a>
+# aexml \<img src=“man/figures/logo.png” align=“right” height=“120” alt=“aexml”
 
 <!-- badges: start -->
 
