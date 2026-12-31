@@ -1,11 +1,22 @@
 Package: aexml
-Title: What the Package Does (One Line, Title Case)
+Title: Generate XML Files for Adverse Event Reporting
 Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Authors@R: c(
+    person(
+      given = "Sebastian",
+      family = "Quirarte-Justo",
+      email = "sebastianquirajus@outlook.com",
+      role = c("aut", "cre")
+    ),
+    person(
+      given = "Laboratorios Sophia S.A. de C.V.",
+      role = "cph"
+    )
+  )
+Description: Provides tools for generating XML files for adverse event
+    reporting in clinical research. The package aims to facilitate the
+    preparation of structured safety data for regulatory submissions.
+License: Apache License (>= 2)
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
